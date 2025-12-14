@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulseras - CoralShellsy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/18094860923?text=Hola%20CoralShellsy,%20me%20interesan%20sus%20pulseras" 
+       class="whatsapp-float" target="_blank" id="whatsappBtn">
+        <i class="fab fa-whatsapp"></i>
+        <span class="notification-badge" id="cartCountNav">0</span>
+    </a>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="CoralShellsy" class="logo-img">
+                <span class="brand-name">CoralShellsy</span>
+            </a>
+
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="pulseras.html" class="nav-link active"><i class="fas fa-gem"></i> Pulseras</a></li>
+                    <li><a href="collares.html" class="nav-link"><i class="fas fa-necklace"></i> Collares</a></li>
+                    <li><a href="otros.html" class="nav-link"><i class="fas fa-star"></i> Otros</a></li>
+                    <li><a href="contacto.html" class="nav-link"><i class="fas fa-phone"></i> Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner de Página -->
+    <section class="page-banner">
+        <div class="container">
+            <h1 class="page-title">Pulseras Marinas</h1>
+            <p class="page-subtitle">Selección exclusiva de pulseras inspiradas en el mar</p>
+            <nav class="breadcrumb">
+                <a href="index.html">Inicio</a> / <span>Pulseras</span>
+            </nav>
+        </div>
+        
+    </section>
+
+    <!-- Productos -->
+    <section class="products-page">
+        <div class="container">
+            <div class="products-header">
+                <h2>Todos Nuestros Modelos</h2>
+                <p>+10 diseños únicos disponibles</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="concha">Con Conchas</button>
+                <button class="filter-btn" data-filter="perla">Con Perlas</button>
+                <button class="filter-btn" data-filter="ancla">Con Anclas</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Producto 1 -->
+                <div class="product-card" data-category="concha">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1590649887895-5d57d10d6e47?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pulsera Concha">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="1">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Con Conchas</span>
+                        <h3 class="product-name">Pulsera Concha Marina</h3>
+                        <p class="product-description">Con detalles en nácar natural y plata 925</p>
+                        <div class="product-price">RD$ 1,250.00</div>
+                        <button class="btn-add-to-cart" data-id="1">
+                            <i class="fas fa-shopping-cart"></i> Añadir
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card" data-category="perla">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1519415711931-702deacf5be8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pulsera Perlas">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="2">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Con Perlas</span>
+                        <h3 class="product-name">Pulsera Sirena</h3>
+                        <p class="product-description">Perlas naturales y charms de estrella de mar</p>
+                        <div class="product-price">RD$ 1,550.00</div>
+                        <button class="btn-add-to-cart" data-id="2">
+                            <i class="fas fa-shopping-cart"></i> Añadir
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card" data-category="ancla">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pulsera Ancla">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="3">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Con Anclas</span>
+                        <h3 class="product-name">Pulsera Capitana</h3>
+                        <p class="product-description">Cuerda náutica con dije de ancla en plata</p>
+                        <div class="product-price">RD$ 980.00</div>
+                        <button class="btn-add-to-cart" data-id="3">
+                            <i class="fas fa-shopping-cart"></i> Añadir
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="product-card" data-category="concha">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pulsera Coral">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="4">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Con Conchas</span>
+                        <h3 class="product-name">Pulsera Coral Azul</h3>
+                        <p class="product-description">Cuentas de coral azul y conchas blancas</p>
+                        <div class="product-price">RD$ 1,350.00</div>
+                        <button class="btn-add-to-cart" data-id="4">
+                            <i class="fas fa-shopping-cart"></i> Añadir
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="product-card" data-category="perla">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594576722512-582d5577dc56?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pulsera Perlas Rosadas">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="5">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Con Perlas</span>
+                        <h3 class="product-name">Pulsera Atardecer</h3>
+                        <p class="product-description">Perlas rosadas y doradas estilo sunset</p>
+                        <div class="product-price">RD$ 1,650.00</div>
+                        <button class="btn-add-to-cart" data-id="5">
+                            <i class="fas fa-shopping-cart"></i> Añadir
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="product-card" data-category="ancla">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pulsera Timón">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="6">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Con Anclas</span>
+                        <h3 class="product-name">Pulsera Timón</h3>
+                        <p class="product-description">Dije de timón náutico en oro rosa</p>
+                        <div class="product-price">RD$ 1,200.00</div>
+                        <button class="btn-add-to-cart" data-id="6">
+                            <i class="fas fa-shopping-cart"></i> Añadir
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>¿No encuentras lo que buscas?</h2>
+            <p>Contáctanos para diseños personalizados o consultas</p>
+            <a href="contacto.html" class="btn btn-cta">
+                <i class="fas fa-comments"></i> Contactar Ahora
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer (mismo que index.html) -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="CoralShellsy" class="footer-logo">
+                    <h3>CoralShellsy</h3>
+                    <p>Accesorios con esencia marina</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/18094860923" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="pulseras.html">Pulseras</a></li>
+                        <li><a href="collares.html">Collares</a></li>
+                        <li><a href="otros.html">Otros</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-phone"></i> +1 (809) 486-0923</p>
+                    <p><i class="fas fa-envelope"></i> coralshellsy@gmail.com</p>
+                    <p><i class="fas fa-clock"></i> 8:30 AM - 8:30 PM</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Entrega a todo RD</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CoralShellsy. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Carrito -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Mi Carrito</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">RD$ <span id="cartTotal">0.00</span></span>
+            </div>
+            <button class="btn btn-whatsapp" id="checkoutBtn">
+                <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+            </button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
